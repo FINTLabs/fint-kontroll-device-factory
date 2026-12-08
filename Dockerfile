@@ -1,4 +1,4 @@
-FROM gradle:9.1.0-jdk25@sha256:d2f954187670397de6dd42c5c3a9d4535409b590059c6d248ff2a59ba67cecc3 as builder
+FROM gradle:9.9.3-jdk25@sha256:eac075c62b05b8129307dace8bdfd5da4e7c9c87ef0fc896324ef1608bab8742 as builder
 USER root
 COPY . .
 RUN gradle --no-daemon clean build && rm -f build/libs/*-plain.jar
