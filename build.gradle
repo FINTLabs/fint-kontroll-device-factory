@@ -13,7 +13,7 @@ description = 'fint-kontroll-device-factory'
 
 java {
     toolchain {
-        languageVersion = JavaLanguageVersion.of(21)
+        languageVersion = JavaLanguageVersion.of(25)
     }
 }
 
@@ -46,6 +46,7 @@ dependencies {
 
 kotlin {
     compilerOptions {
+        jvmTarget = org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_25
         freeCompilerArgs.addAll '-Xjsr305=strict'
     }
 }

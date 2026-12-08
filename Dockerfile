@@ -1,8 +1,8 @@
-FROM gradle:8.7-jdk21@sha256:afba668dbed80665ed2cee8b16010c51e9639be3424c3f897637701bdd89371b as builder
+FROM gradle:9.1.0-jdk25@sha256:d2f954187670397de6dd42c5c3a9d4535409b590059c6d248ff2a59ba67cecc3 as builder
 USER root
 COPY . .
-RUN gradle --no-daemon build
-FROM gcr.io/distroless/java21@sha256:e5ddc8b22604bf842e43e0e3cc6694da4c3440714749121f024e2ee1d1808539
+RUN gradle --no-daemon clean build && rm -f build/libs/*-plain.jar
+FROM gcr.io/distroless/java25@sha256:2b69a4e2c905ec18cdf267f4b3821ac9feaf737dae588a190f918079b380e434
 ENV JAVA_TOOL_OPTIONS -XX:+ExitOnOutOfMemoryError
 COPY --from=builder /home/gradle/build/libs/fint-kontroll-device-factory-*.jar /data/app.jar
 CMD ["/data/app.jar"]
