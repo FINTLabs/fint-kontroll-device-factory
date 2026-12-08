@@ -83,7 +83,7 @@ jobs:
         run: ./gradlew build --no-daemon
 
       - name: Log in to the Container registry
-        uses: docker/login-action@v4.6.0
+        uses: docker/login-action@v4.8.0
         with:
           registry: ${{ env.REGISTRY }}
           username: ${{ github.actor }}
@@ -143,7 +143,7 @@ jobs:
           use-kubelogin: 'true'
 
       - name: Deploy to ${{ env.CLUSTER_NAME }}
-        uses: azure/k8s-deploy@v7.0.0
+        uses: azure/k8s-deploy@v7.0.1
         with:
           manifests: ${{ steps.bake-in-workspace.outputs.manifest }}
           namespace: ${{ env.ORG }}
