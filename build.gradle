@@ -43,7 +43,7 @@ dependencies {
     implementation 'com.fasterxml.jackson.module:jackson-module-kotlin'
     implementation 'org.jetbrains.kotlin:kotlin-reflect'
     implementation 'org.springframework.kafka:spring-kafka'
-    implementation 'io.github.oshai:kotlin-logging-jvm:7.0.3'
+    implementation 'io.github.oshai:kotlin-logging-jvm:8.0.7'
     implementation 'no.novari:kafka:6.0.0'
     implementation 'no.novari:flyt-cache:2.0.0'
     implementation("no.novari:fint-ressurs-resource-model-java:4.1.0")
