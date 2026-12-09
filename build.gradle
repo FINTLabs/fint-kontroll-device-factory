@@ -29,10 +29,10 @@ dependencyManagement {
     // ktlint 1.5.0 parses sources with the Kotlin 2.1 compiler.
     ktlint {
         imports {
-            mavenBom 'org.jetbrains.kotlin:kotlin-bom:2.1.0'
+            mavenBom 'org.jetbrains.kotlin:kotlin-bom:2.5.0'
         }
         dependencies {
-            dependency 'org.jetbrains.kotlin:kotlin-compiler-embeddable:2.1.0'
+            dependency 'org.jetbrains.kotlin:kotlin-compiler-embeddable:2.5.0'
         }
     }
 }
