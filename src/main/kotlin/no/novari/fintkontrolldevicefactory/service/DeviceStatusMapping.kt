@@ -24,14 +24,17 @@ fun mapToKontrollDeviceStatus(
             logger.debug("Device has status ACTIVE")
             ACTIVE
         }
+
         deviceConfiguration.status.inactive.contains(fintStatus) -> {
             logger.debug("Device has status INACTIVE")
             INACTIVE
         }
+
         deviceConfiguration.status.deleted.contains(fintStatus) -> {
             logger.debug("Device has status DELETED")
             DELETED
         }
+
         else -> {
             logger.warn("Device has status INVALID")
             INVALID
